@@ -1,3 +1,9 @@
+libnginx-mod-http-upstream-fair (1:0.0~git20120408.a18b409-7+ubuntu26.04.1+deb.meiners.net+1.30.9) resolute; urgency=medium
+
+  * New upstream version 1.30.9
+
+ -- David Meiners <david@meiners.net>  Sun, 20 Dec 2026 00:56:30 +0000
+
 libnginx-mod-http-upstream-fair (1:0.0~git20120408.a18b409-7+ubuntu26.04.1+deb.meiners.net+1.30.8) resolute; urgency=medium
 
   * New upstream version 1.30.8
